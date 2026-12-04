@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beyond Research | Zheyan Zhao</title>
+  <meta name="description" content="Notes, courses, photography, and everyday observations by Zheyan Zhao.">
+  <meta name="theme-color" content="#f7f4ed">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var system = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = saved === "dark" || saved === "light" ? saved : system;
+      } catch (error) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="glass-filter" aria-hidden="true"></div>
+    <div class="glass-tint" aria-hidden="true"></div>
+    <div class="header-shell">
+      <div class="header-top">
+        <a class="brand" href="./" aria-label="Zheyan Zhao home">
+          <span class="brand-mark" aria-hidden="true">ZZ</span>
+          <span class="brand-copy"><strong>Zheyan Zhao</strong><small>Yunnan Agricultural University</small></span>
+        </a>
+        <div class="header-actions">
+          <a class="header-link" href="https://github.com/zhaozy0618Bob" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode"><span class="theme-toggle__dot" aria-hidden="true"></span><span class="theme-toggle__label">Dark</span></button>
+          <span class="header-avatar" aria-hidden="true">ZZ</span>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span class="sr-only">Open navigation</span></button>
+      </div>
+      <div class="header-bottom">
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <a href="./">About Me</a>
+          <a href="projects.html">Projects</a>
+          <a class="is-current" href="beyond.html" aria-current="page">Beyond Research</a>
+        </nav>
+        <p class="header-motto">Agriculture · Supply Chains · Learning</p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <h1>Beyond Research</h1>
+      <p class="page-lead reveal">The main pages record research and professional learning. This page holds the material around it: notes from books and tools, ideas for teaching, photographs, and observations that do not fit neatly inside a project.</p>
+
+      <section class="beyond-grid">
+        <article class="beyond-card beyond-card--large reveal">
+          <div class="beyond-card__visual beyond-card__visual--photo" aria-hidden="true">
+            <span class="photo-sun"></span>
+            <span class="photo-hill photo-hill--one"></span>
+            <span class="photo-hill photo-hill--two"></span>
+          </div>
+          <div class="beyond-card__body">
+            <p class="project-index">01 / Observation</p>
+            <h2>Photography</h2>
+            <p>An evolving visual notebook of landscapes, markets, streets, and ordinary details. Photography is how I practise noticing before explaining.</p>
+            <span class="coming-soon">Collection coming soon</span>
+          </div>
+        </article>
+
+        <article class="beyond-card reveal">
+          <div class="beyond-card__monogram" aria-hidden="true">N</div>
+          <div class="beyond-card__body">
+            <p class="project-index">02 / Learning in public</p>
+            <h2>Notes</h2>
+            <p>Short records of methods, readings, software, and lessons from projects. I am interested in the steps that are usually edited out of final reports.</p>
+            <span class="coming-soon">Growing slowly</span>
+          </div>
+        </article>
+
+        <article class="beyond-card reveal">
+          <div class="beyond-card__monogram" aria-hidden="true">C</div>
+          <div class="beyond-card__body">
+            <p class="project-index">03 / Teaching</p>
+            <h2>Courses</h2>
+            <p>Planned text and video lessons on practical topics such as agricultural supply chains, basic data analysis, and Chinese language for international learners.</p>
+            <span class="coming-soon">In development</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="quiet-note reveal">
+        <p>“A personal website does not need to turn every part of life into a résumé.”</p>
+        <span>This page is intentionally allowed to remain unfinished.</span>
+      </section>
+
+      <div class="end-note reveal">
+        <a class="button button--solid" href="./">Back to About Me <span aria-hidden="true">←</span></a>
+        <a class="button button--text" href="projects.html">Explore projects <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div><strong>Zheyan Zhao <span lang="zh-CN">赵喆彦</span></strong><p>Agricultural economics, operations, and supply chains.</p></div>
+    <div class="footer-links"><a href="https://github.com/zhaozy0618Bob" target="_blank" rel="noopener noreferrer">GitHub</a><a href="./">About</a><a href="projects.html">Projects</a></div>
+    <p class="copyright">© <span data-year>2026</span> Zheyan Zhao</p>
+  </footer>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
