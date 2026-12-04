@@ -85,100 +85,18 @@
     });
   }
 
-  function makeContactModal() {
-    var modal = document.createElement("div");
-    modal.className = "contact-modal";
-    modal.id = "contactModal";
-    modal.setAttribute("role", "dialog");
-    modal.setAttribute("aria-modal", "true");
-    modal.innerHTML =
-      '<div class="contact-dialog">' +
-        '<div class="contact-dialog__head">' +
-          '<h2 id="contactDialogTitle"></h2>' +
-          '<button class="dialog-close" type="button" aria-label="Close">' +
-            '<span class="icon icon-close" aria-hidden="true"></span>' +
-          '</button>' +
-        '</div>' +
-        '<div id="contactDialogBody"></div>' +
-      '</div>';
-    document.body.appendChild(modal);
-
-    modal.addEventListener("click", function (event) {
-      if (event.target === modal) closeModal();
-    });
-    modal.querySelector(".dialog-close").addEventListener("click", closeModal);
-    return modal;
-  }
-
-  var contactModal = makeContactModal();
-
-  function closeModal() {
-    contactModal.classList.remove("is-open");
-    document.body.style.overflow = "";
-  }
-
-  function addContactRow(container, type, value) {
-    var row = document.createElement("div");
-    row.className = "contact-row";
-
-    var text;
-    if (type === "email") {
-      text = document.createElement("a");
-      text.href = "mailto:" + value;
-      text.textContent = value;
-    } else {
-      text = document.createElement("code");
-      text.textContent = value;
-    }
-
-    var copy = document.createElement("button");
-    copy.className = "copy-btn";
-    copy.type = "button";
-    copy.innerHTML =
-      '<span class="icon icon-copy" aria-hidden="true"></span>' +
-      "<span>" + (currentLanguage() === "en" ? "Copy" : "复制") + "</span>";
-    copy.addEventListener("click", function () {
-      copyText(value);
-    });
-
-    row.append(text, copy);
-    container.appendChild(row);
-  }
-
-  function openContact(type) {
-    var title = document.getElementById("contactDialogTitle");
-    var body = document.getElementById("contactDialogBody");
-    body.innerHTML = "";
-
-    if (type === "email") {
-      title.textContent = currentLanguage() === "en" ? "Email" : "邮箱";
-      addContactRow(body, "email", "zhaozy0618@outlook.com");
-      addContactRow(body, "email", "2023315622@stu.ynau.edu.cn");
-    } else if (type === "wechat") {
-      title.textContent = currentLanguage() === "en" ? "WeChat" : "微信";
-      addContactRow(body, "text", "zhaozy0618");
-    }
-
-    contactModal.classList.add("is-open");
-    document.body.style.overflow = "hidden";
-    contactModal.querySelector(".dialog-close").focus();
-  }
-
-  document.querySelectorAll("[data-contact]").forEach(function (control) {
+  document.querySelectorAll("[data-copy]").forEach(function (control) {
     control.addEventListener("click", function () {
-      openContact(control.dataset.contact);
+      copyText(control.dataset.copy);
     });
-  });
-
-  document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape" && contactModal.classList.contains("is-open")) {
-      closeModal();
-    }
   });
 
   function copyText(value) {
     var done = function () {
-      showToast(currentLanguage() === "en" ? "Copied" : "已复制");
+      showToast(currentLanguage() === "en" ? "WeChat copied" : "微信号已复制");
+    };
+    var failed = function () {
+      showToast(currentLanguage() === "en" ? "Copy failed" : "复制失败，请手动复制");
     };
     var fallback = function () {
       var input = document.createElement("textarea");
@@ -189,9 +107,10 @@
       input.focus();
       input.select();
       try {
-        document.execCommand("copy");
-        done();
-      } catch (error) {}
+        document.execCommand("copy") ? done() : failed();
+      } catch (error) {
+        failed();
+      }
       input.remove();
     };
 

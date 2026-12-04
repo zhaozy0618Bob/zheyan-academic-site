@@ -306,8 +306,6 @@ html[data-theme="dark"] .brand-mark {
 .icon-moon { -webkit-mask-image: url("../icons/moon.svg"); mask-image: url("../icons/moon.svg"); }
 .icon-sun { -webkit-mask-image: url("../icons/sun.svg"); mask-image: url("../icons/sun.svg"); }
 .icon-menu { -webkit-mask-image: url("../icons/menu.svg"); mask-image: url("../icons/menu.svg"); }
-.icon-close { -webkit-mask-image: url("../icons/x.svg"); mask-image: url("../icons/x.svg"); }
-.icon-copy { -webkit-mask-image: url("../icons/copy.svg"); mask-image: url("../icons/copy.svg"); }
 .icon-arrow { -webkit-mask-image: url("../icons/arrow-right.svg"); mask-image: url("../icons/arrow-right.svg"); }
 
 .round-control,
@@ -1376,97 +1374,6 @@ html[data-theme="dark"] .button--solid {
 .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
-}
-
-.contact-modal {
-  position: fixed;
-  inset: 0;
-  z-index: 2000;
-  display: none;
-  place-items: center;
-  padding: 20px;
-  background: rgba(7, 16, 10, 0.58);
-  -webkit-backdrop-filter: blur(5px);
-  backdrop-filter: blur(5px);
-}
-
-.contact-modal.is-open {
-  display: grid;
-}
-
-.contact-dialog {
-  width: min(100%, 460px);
-  padding: 28px;
-  border: 1px solid var(--line);
-  background: var(--surface);
-  box-shadow: var(--shadow);
-}
-
-.contact-dialog__head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  margin-bottom: 18px;
-}
-
-.contact-dialog__head h2 {
-  margin: 0;
-  font-size: 2rem;
-}
-
-.dialog-close {
-  display: grid;
-  place-items: center;
-  width: 34px;
-  height: 34px;
-  padding: 0;
-  border: 1px solid var(--line);
-  border-radius: 50%;
-  background: transparent;
-  cursor: pointer;
-}
-
-.contact-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 14px 0;
-  border-top: 1px solid var(--line);
-}
-
-.contact-row a,
-.contact-row code {
-  color: var(--ink);
-  font-family: var(--sans);
-  font-size: 0.9rem;
-  text-decoration: none;
-  word-break: break-all;
-}
-
-.contact-row a:hover {
-  color: var(--clay);
-}
-
-.copy-btn {
-  display: inline-flex;
-  flex: 0 0 auto;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 9px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: transparent;
-  color: var(--muted);
-  cursor: pointer;
-  font-size: 0.65rem;
-  font-weight: 700;
-}
-
-.copy-btn:hover {
-  border-color: var(--clay);
-  color: var(--clay);
 }
 
 .toast {
