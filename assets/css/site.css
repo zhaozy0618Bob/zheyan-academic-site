@@ -70,6 +70,10 @@ body {
   text-rendering: optimizeLegibility;
 }
 
+.lang-zh {
+  line-break: strict;
+}
+
 html[data-lang="zh"] .lang-en,
 html[data-lang="en"] .lang-zh {
   display: none !important;
@@ -433,6 +437,7 @@ h4 {
   font-family: var(--serif);
   font-weight: 600;
   letter-spacing: -0.022em;
+  text-wrap: balance;
 }
 
 html[data-theme="dark"] h1,
@@ -473,6 +478,7 @@ h3 {
 
 p {
   margin: 0 0 1.2em;
+  text-wrap: pretty;
 }
 
 .kicker {
@@ -496,6 +502,13 @@ p {
   margin-bottom: 22px;
   font-size: clamp(2.55rem, 5.2vw, 4.5rem);
   line-height: 0.99;
+  text-wrap: balance;
+}
+
+html[data-lang="zh"] .intro-hero h2 {
+  max-width: none;
+  font-size: clamp(2.45rem, 4.8vw, 4.2rem);
+  white-space: nowrap;
 }
 
 .intro-copy {
@@ -1580,6 +1593,10 @@ html[data-theme="dark"] .button--solid {
 
   .intro-hero h2 {
     font-size: clamp(2.55rem, 13vw, 4rem);
+  }
+
+  html[data-lang="zh"] .intro-hero h2 {
+    font-size: clamp(2.2rem, 10.5vw, 3.8rem);
   }
 
   .monogram-card {
