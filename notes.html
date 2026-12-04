@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-lang="zh" data-title-zh="笔记 | 赵喆彦" data-title-en="Notes | Zheyan Zhao">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="赵喆彦的学习笔记：工具、阅读、研究方法与项目之外的思考。">
+  <meta name="theme-color" content="#f6f3eb">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("site-theme");
+        var language = localStorage.getItem("site-language");
+        document.documentElement.dataset.theme = theme === "dark" || theme === "light" ? theme : window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.lang = language === "en" || language === "zh" ? language : navigator.language.toLowerCase().indexOf("zh") === 0 ? "zh" : "en";
+      } catch (error) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main"><span class="lang-zh">跳到正文</span><span class="lang-en">Skip to content</span></a>
+  <header class="site-header">
+    <div class="header-shell">
+      <div class="header-top">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">ZZ</span><span class="brand-copy"><strong>Zheyan Zhao</strong><small><span class="lang-zh">农业 · 供应链 · 持续学习</span><span class="lang-en">Agriculture · Supply chains · Learning</span></small></span></a>
+        <div class="header-controls">
+          <div class="icon-links" aria-label="Contact links">
+            <a class="icon-btn" href="https://github.com/zhaozy0618Bob" target="_blank" rel="noopener noreferrer" data-label-zh="GitHub" data-label-en="GitHub"><span class="icon icon-github" aria-hidden="true"></span></a>
+            <button class="icon-btn" type="button" data-contact="email" data-label-zh="邮箱" data-label-en="Email"><span class="icon icon-mail" aria-hidden="true"></span></button>
+            <a class="icon-btn" href="tel:+8617355516919" data-label-zh="电话" data-label-en="Phone"><span class="icon icon-phone" aria-hidden="true"></span></a>
+            <button class="icon-btn" type="button" data-contact="wechat" data-label-zh="微信" data-label-en="WeChat"><span class="icon icon-wechat" aria-hidden="true"></span></button>
+            <a class="icon-btn" href="https://www.xiaohongshu.com/user/profile/6200ebac000000001000cfbd" target="_blank" rel="noopener noreferrer" data-label-zh="小红书" data-label-en="Xiaohongshu"><span class="icon icon-xiaohongshu" aria-hidden="true"></span></a>
+            <a class="icon-btn" href="https://space.bilibili.com/397835449" target="_blank" rel="noopener noreferrer" data-label-zh="哔哩哔哩" data-label-en="Bilibili"><span class="icon icon-bilibili" aria-hidden="true"></span></a>
+          </div>
+          <div class="header-actions-right"><button class="language-toggle" type="button" data-language-toggle>EN</button><button class="round-control" type="button" data-theme-toggle aria-label="Switch to dark mode"><span class="icon icon-moon" aria-hidden="true"></span></button></div>
+        </div>
+        <button class="mobile-nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav"><span class="icon icon-menu" aria-hidden="true"></span><span class="sr-only">Menu</span></button>
+      </div>
+      <div class="header-bottom">
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="index.html"><span class="lang-zh">关于我</span><span class="lang-en">About</span></a>
+          <a href="projects.html"><span class="lang-zh">项目</span><span class="lang-en">Projects</span></a>
+          <a class="is-current" href="notes.html" aria-current="page"><span class="lang-zh">笔记</span><span class="lang-en">Notes</span></a>
+          <a href="courses.html"><span class="lang-zh">课程</span><span class="lang-en">Courses</span></a>
+          <a href="beyond.html"><span class="lang-zh">生活与兴趣</span><span class="lang-en">Beyond</span></a>
+        </nav>
+        <p class="header-motto"><span class="lang-zh">跟随问题，持续学习</span><span class="lang-en">Following questions, learning in public</span></p>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="article-wrap">
+      <h1><span class="lang-zh">笔记</span><span class="lang-en">Notes</span></h1>
+      <p class="page-lead reveal"><span class="lang-zh">这里记录项目之外的学习：工具怎样使用、文章留下了什么问题、研究过程有哪些容易被省略的步骤。笔记不追求完整，只保留值得再次打开的部分。</span><span class="lang-en">This is where I keep learning that happens outside projects: how tools work, what questions remain after reading, and the research steps usually left out of final reports. These notes do not need to be complete; they only need to remain worth returning to.</span></p>
+
+      <section class="category-grid">
+        <article class="category-card reveal">
+          <p class="kicker">01 · <span class="lang-zh">工具与工作流</span><span class="lang-en">Tools and workflow</span></p>
+          <h2><span class="lang-zh">把复杂任务拆成可重复的步骤</span><span class="lang-en">Turning complex tasks into repeatable steps</span></h2>
+          <p><span class="lang-zh">EViews、Excel、Python、写作和资料整理中使用过的方法，包括哪些步骤真正有效，哪些地方容易出错。</span><span class="lang-en">Methods I use in EViews, Excel, Python, writing, and research organisation, including what works and where mistakes tend to happen.</span></p>
+        </article>
+        <article class="category-card reveal">
+          <p class="kicker">02 · <span class="lang-zh">阅读与思考</span><span class="lang-en">Reading and ideas</span></p>
+          <h2><span class="lang-zh">读完以后还留下来的问题</span><span class="lang-en">Questions that remain after reading</span></h2>
+          <p><span class="lang-zh">书、论文、文章和播客带来的启发，以及它们怎样改变我对农业、商业和自我学习的理解。</span><span class="lang-en">Ideas from books, papers, articles, and podcasts, and how they change how I understand agriculture, business, and learning.</span></p>
+        </article>
+        <article class="category-card reveal">
+          <p class="kicker">03 · <span class="lang-zh">研究方法</span><span class="lang-en">Research methods</span></p>
+          <h2><span class="lang-zh">最终报告里通常看不到的部分</span><span class="lang-en">The parts usually missing from the final report</span></h2>
+          <p><span class="lang-zh">问卷设计、访谈、数据清理、模型选择、结果核对和失败尝试。过程本身也是知识。</span><span class="lang-en">Survey design, interviews, data cleaning, model choice, verification, and failed attempts. The process is knowledge too.</span></p>
+        </article>
+        <article class="category-card reveal">
+          <p class="kicker">04 · <span class="lang-zh">学习记录</span><span class="lang-en">Learning logs</span></p>
+          <h2><span class="lang-zh">我在学会什么，以及还没学会什么</span><span class="lang-en">What I am learning, and what I have not learned yet</span></h2>
+          <p><span class="lang-zh">关于课程、语言、软件、写作和研究选择的阶段性记录，包括不确定和改变方向的时候。</span><span class="lang-en">Periodic notes on courses, language, software, writing, and research choices, including uncertainty and changing direction.</span></p>
+        </article>
+      </section>
+
+      <div class="empty-note reveal">
+        <p><span class="lang-zh">第一批笔记正在整理。这里不会用虚构文章填满页面，内容准备好后会按主题逐步发布。</span><span class="lang-en">The first notes are being organised. I will not fill this page with invented articles; notes will be published by theme when they are ready.</span></p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-brand"><strong>Zheyan Zhao · 赵喆彦</strong><p><span class="lang-zh">在农业、供应链、学习与生活之间持续记录。</span><span class="lang-en">A continuing record across agriculture, supply chains, learning, and everyday life.</span></p></div>
+      <div class="footer-col"><h3><span class="lang-zh">浏览</span><span class="lang-en">Explore</span></h3><a href="index.html"><span class="lang-zh">关于我</span><span class="lang-en">About</span></a><a href="projects.html"><span class="lang-zh">项目</span><span class="lang-en">Projects</span></a><a href="notes.html"><span class="lang-zh">笔记</span><span class="lang-en">Notes</span></a><a href="courses.html"><span class="lang-zh">课程</span><span class="lang-en">Courses</span></a><a href="beyond.html"><span class="lang-zh">生活与兴趣</span><span class="lang-en">Beyond</span></a></div>
+      <div class="footer-col"><h3><span class="lang-zh">联系</span><span class="lang-en">Contact</span></h3><a href="mailto:zhaozy0618@outlook.com">zhaozy0618@outlook.com</a><a href="mailto:2023315622@stu.ynau.edu.cn">2023315622@stu.ynau.edu.cn</a><a href="tel:+8617355516919">+86 173 5551 6919</a><button type="button" data-contact="wechat">WeChat · zhaozy0618</button><a href="https://github.com/zhaozy0618Bob" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.xiaohongshu.com/user/profile/6200ebac000000001000cfbd" target="_blank" rel="noopener noreferrer"><span class="lang-zh">小红书</span><span class="lang-en">Xiaohongshu</span></a><a href="https://space.bilibili.com/397835449" target="_blank" rel="noopener noreferrer">Bilibili</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span data-year>2026</span> Zheyan Zhao</span><span><span class="lang-zh">保留过程，也保留好奇心。</span><span class="lang-en">Keeping the process, and the curiosity.</span></span></div>
+  </footer>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

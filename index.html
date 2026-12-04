@@ -1,356 +1,337 @@
 <!doctype html>
-<html lang="en" data-theme="light">
+<html
+  lang="zh-CN"
+  data-theme="light"
+  data-lang="zh"
+  data-title-zh="赵喆彦 | 农业、供应链与持续学习"
+  data-title-en="Zheyan Zhao | Agriculture, Supply Chains & Learning"
+>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Zheyan Zhao | Agricultural Economics & Supply Chains</title>
-  <meta name="description" content="Personal academic website of Zheyan Zhao, focusing on agricultural value chains, cold-chain logistics, demand forecasting, and regional trade.">
-  <meta name="theme-color" content="#f7f4ed">
+  <meta name="description" content="赵喆彦的个人主页，记录农业、供应链、项目、学习、中文课程与生活观察。">
+  <meta name="theme-color" content="#f6f3eb">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script>
     (function () {
       try {
-        var saved = localStorage.getItem("theme");
-        var system = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-        document.documentElement.dataset.theme = saved === "dark" || saved === "light" ? saved : system;
+        var theme = localStorage.getItem("site-theme");
+        var language = localStorage.getItem("site-language");
+        document.documentElement.dataset.theme =
+          theme === "dark" || theme === "light"
+            ? theme
+            : window.matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+        document.documentElement.dataset.lang =
+          language === "en" || language === "zh"
+            ? language
+            : navigator.language.toLowerCase().indexOf("zh") === 0
+              ? "zh"
+              : "en";
       } catch (error) {}
     })();
   </script>
   <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main"><span class="lang-zh">跳到正文</span><span class="lang-en">Skip to content</span></a>
 
   <header class="site-header">
-    <div class="glass-filter" aria-hidden="true"></div>
-    <div class="glass-tint" aria-hidden="true"></div>
     <div class="header-shell">
       <div class="header-top">
-        <a class="brand" href="./" aria-label="Zheyan Zhao home">
+        <a class="brand" href="index.html">
           <span class="brand-mark" aria-hidden="true">ZZ</span>
           <span class="brand-copy">
             <strong>Zheyan Zhao</strong>
-            <small>Yunnan Agricultural University</small>
+            <small><span class="lang-zh">农业 · 供应链 · 持续学习</span><span class="lang-en">Agriculture · Supply chains · Learning</span></small>
           </span>
         </a>
-
-        <div class="header-actions">
-          <a class="header-link" href="https://github.com/zhaozy0618Bob" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
-          <button class="theme-toggle" type="button" aria-label="Switch to dark mode">
-            <span class="theme-toggle__dot" aria-hidden="true"></span>
-            <span class="theme-toggle__label">Dark</span>
-          </button>
-          <span class="header-avatar" aria-hidden="true">ZZ</span>
+        <div class="header-controls">
+          <div class="icon-links" aria-label="Contact links">
+            <a class="icon-btn" href="https://github.com/zhaozy0618Bob" target="_blank" rel="noopener noreferrer" data-label-zh="GitHub" data-label-en="GitHub"><span class="icon icon-github" aria-hidden="true"></span></a>
+            <button class="icon-btn" type="button" data-contact="email" data-label-zh="邮箱" data-label-en="Email"><span class="icon icon-mail" aria-hidden="true"></span></button>
+            <a class="icon-btn" href="tel:+8617355516919" data-label-zh="电话" data-label-en="Phone"><span class="icon icon-phone" aria-hidden="true"></span></a>
+            <button class="icon-btn" type="button" data-contact="wechat" data-label-zh="微信" data-label-en="WeChat"><span class="icon icon-wechat" aria-hidden="true"></span></button>
+            <a class="icon-btn" href="https://www.xiaohongshu.com/user/profile/6200ebac000000001000cfbd" target="_blank" rel="noopener noreferrer" data-label-zh="小红书" data-label-en="Xiaohongshu"><span class="icon icon-xiaohongshu" aria-hidden="true"></span></a>
+            <a class="icon-btn" href="https://space.bilibili.com/397835449" target="_blank" rel="noopener noreferrer" data-label-zh="哔哩哔哩" data-label-en="Bilibili"><span class="icon icon-bilibili" aria-hidden="true"></span></a>
+          </div>
+          <div class="header-actions-right">
+            <button class="language-toggle" type="button" data-language-toggle>EN</button>
+            <button class="round-control" type="button" data-theme-toggle aria-label="Switch to dark mode"><span class="icon icon-moon" aria-hidden="true"></span></button>
+          </div>
         </div>
-
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-          <span></span><span></span>
-          <span class="sr-only">Open navigation</span>
+        <button class="mobile-nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
+          <span class="icon icon-menu" aria-hidden="true"></span>
+          <span class="sr-only">Menu</span>
         </button>
       </div>
-
       <div class="header-bottom">
-        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-          <a class="is-current" href="./" aria-current="page">About Me</a>
-          <a href="projects.html">Projects</a>
-          <a href="beyond.html">Beyond Research</a>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a class="is-current" href="index.html" aria-current="page"><span class="lang-zh">关于我</span><span class="lang-en">About</span></a>
+          <a href="projects.html"><span class="lang-zh">项目</span><span class="lang-en">Projects</span></a>
+          <a href="notes.html"><span class="lang-zh">笔记</span><span class="lang-en">Notes</span></a>
+          <a href="courses.html"><span class="lang-zh">课程</span><span class="lang-en">Courses</span></a>
+          <a href="beyond.html"><span class="lang-zh">生活与兴趣</span><span class="lang-en">Beyond</span></a>
         </nav>
-        <p class="header-motto">Agriculture · Supply Chains · Learning</p>
+        <p class="header-motto"><span class="lang-zh">跟随问题，持续学习</span><span class="lang-en">Following questions, learning in public</span></p>
       </div>
     </div>
   </header>
 
   <main id="main">
     <article class="article-wrap">
-      <h1>About Me</h1>
+      <h1><span class="lang-zh">关于我</span><span class="lang-en">About Me</span></h1>
 
-      <section class="hero reveal">
-        <div class="hero-copy">
-          <p class="eyebrow">Agricultural economics · Operations · Supply chains</p>
-          <h2>Hi, I'm Zheyan Zhao <span class="name-cn" lang="zh-CN">赵喆彦</span></h2>
-          <p class="lead">I am a final-year student in Agricultural and Forestry Economics at the International College of Yunnan Agricultural University, China.</p>
-          <p>My work sits at the intersection of agricultural value chains, cold-chain logistics, demand forecasting, and regional trade. I am interested in how careful field research and quantitative analysis can help local industries understand real operational problems and make better decisions.</p>
-          <p>This site is a record of that learning process: the questions I investigate, the methods I use, and the projects I build along the way.</p>
+      <section class="intro-hero reveal">
+        <div class="intro-copy">
+          <p class="kicker"><span class="lang-zh">农业经济 · 供应链 · 内容与观察</span><span class="lang-en">Agricultural economics · Supply chains · Observation</span></p>
+          <h2><span class="lang-zh">你好，我是喆彦。</span><span class="lang-en">Hi, I’m Zheyan.</span></h2>
+          <p class="lead"><span class="lang-zh">我喜欢从真实问题出发，慢慢弄清楚一个系统怎样运转。</span><span class="lang-en">I like starting with real questions and taking time to understand how a system actually works.</span></p>
+          <p><span class="lang-zh">我在云南农业大学国际学院学习农林经济管理，也持续接触供应链、数据分析、跨境贸易、内容表达和中文教学。这里不是一份在线简历，而是一处记录我怎样理解问题、做项目、学习和观察生活的地方。</span><span class="lang-en">I study Agricultural and Forestry Economics at Yunnan Agricultural University’s International College, with continuing interests in supply chains, data analysis, cross-border trade, communication, and Chinese teaching. This is not an online CV. It is a place to record how I understand questions, build projects, learn, and observe everyday life.</span></p>
           <div class="hero-actions">
-            <a class="button button--solid" href="projects.html">Explore projects <span aria-hidden="true">→</span></a>
-            <a class="button button--text" href="#experience">View experience <span aria-hidden="true">↓</span></a>
+            <a class="button button--solid" href="projects.html"><span class="lang-zh">看看项目</span><span class="lang-en">Explore projects</span> <span class="icon icon-arrow" aria-hidden="true"></span></a>
+            <a class="button button--text" href="notes.html"><span class="lang-zh">去读笔记</span><span class="lang-en">Read notes</span> <span class="icon icon-arrow" aria-hidden="true"></span></a>
           </div>
         </div>
 
-        <aside class="identity-card reveal" aria-label="Profile summary">
-          <div class="identity-portrait" aria-hidden="true">
-            <span class="identity-portrait__initials">ZZ</span>
-            <span class="identity-portrait__line"></span>
-            <span class="identity-portrait__caption">Field notes<br>and supply chains</span>
+        <aside class="monogram-card reveal" aria-label="Profile">
+          <div class="monogram-panel">
+            <span class="monogram-big" aria-hidden="true">ZZ</span>
+            <span class="monogram-caption"><span class="lang-zh">在问题、田野与日常之间记录学习。</span><span class="lang-en">Learning between questions, fieldwork, and everyday life.</span></span>
           </div>
-          <dl class="identity-facts">
-            <div>
-              <dt>Based in</dt>
-              <dd>Yunnan, China</dd>
-            </div>
-            <div>
-              <dt>Currently</dt>
-              <dd>BSc Agricultural &amp; Forestry Economics</dd>
-            </div>
-            <div>
-              <dt>Focus</dt>
-              <dd>Agri-food systems, logistics, forecasting</dd>
-            </div>
+          <dl class="mini-facts">
+            <div><dt><span class="lang-zh">所在</span><span class="lang-en">Based in</span></dt><dd><span class="lang-zh">中国云南</span><span class="lang-en">Yunnan, China</span></dd></div>
+            <div><dt><span class="lang-zh">正在</span><span class="lang-en">Currently</span></dt><dd><span class="lang-zh">农林经济管理本科</span><span class="lang-en">BSc Agricultural &amp; Forestry Economics</span></dd></div>
+            <div><dt><span class="lang-zh">关注</span><span class="lang-en">Focus</span></dt><dd><span class="lang-zh">农业、供应链与学习表达</span><span class="lang-en">Agriculture, supply chains, and learning in public</span></dd></div>
           </dl>
-          <a class="identity-link" href="https://github.com/zhaozy0618Bob" target="_blank" rel="noopener noreferrer">Find me on GitHub <span aria-hidden="true">↗</span></a>
         </aside>
       </section>
 
-      <section id="experience" class="content-section reveal">
-        <div class="section-heading">
-          <p class="section-kicker">Learning through real questions</p>
-          <h2>Education &amp; Research Experience</h2>
+      <section class="section reveal">
+        <div class="section-head">
+          <p class="kicker"><span class="lang-zh">我现在怎样学习</span><span class="lang-en">How I learn now</span></p>
+          <h2><span class="lang-zh">从问题开始，而不是从标签开始</span><span class="lang-en">Start with questions, not labels</span></h2>
+        </div>
+        <div class="focus-grid">
+          <article class="focus-card">
+            <span class="index">01</span>
+            <h3><span class="lang-zh">真实问题与田野</span><span class="lang-en">Real questions and fieldwork</span></h3>
+            <p><span class="lang-zh">先理解业务如何运转，再决定用什么数据和方法。冷链、咖啡、花卉和餐饮项目都从这里开始。</span><span class="lang-en">Understand how the work happens before choosing data and methods. My cold-chain, coffee, flower, and restaurant projects all begin here.</span></p>
+          </article>
+          <article class="focus-card">
+            <span class="index">02</span>
+            <h3><span class="lang-zh">供应链与实践</span><span class="lang-en">Supply chains in practice</span></h3>
+            <p><span class="lang-zh">采购、仓储、对账和跨境运营让我看到，分析必须回到真实的成本和协作关系中。</span><span class="lang-en">Procurement, warehousing, reconciliation, and cross-border operations show me that analysis has to return to real costs and coordination.</span></p>
+          </article>
+          <article class="focus-card">
+            <span class="index">03</span>
+            <h3><span class="lang-zh">公开记录学习</span><span class="lang-en">Learning in public</span></h3>
+            <p><span class="lang-zh">我把方法、工具、阅读和未完成的想法写下来，让这个网站保留过程，而不只展示结果。</span><span class="lang-en">I write down methods, tools, readings, and unfinished ideas so this site keeps the process, not only the outcome.</span></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-head">
+          <p class="kicker"><span class="lang-zh">精选成长时间轴</span><span class="lang-en">Selected journey</span></p>
+          <h2><span class="lang-zh">学习、实践与社区经历</span><span class="lang-en">Learning, practice, and community</span></h2>
+          <p class="section-intro"><span class="lang-zh">这里只保留能够说明我如何改变的节点。更完整的经历不会全部堆在首页。</span><span class="lang-en">Only the moments that explain how I changed are kept here. The homepage does not need to carry every experience.</span></p>
         </div>
 
         <div class="timeline">
           <div class="timeline-progress" aria-hidden="true"></div>
-
-          <div class="timeline-item timeline-item--current">
-            <div class="timeline-dot">YAU</div>
-            <div class="timeline-card">
-              <div class="timeline-header">
-                <h3>BSc in Agricultural and Forestry Economics</h3>
-                <span class="timeline-date">2023 — 2027</span>
-              </div>
-              <p class="timeline-org">Yunnan Agricultural University · International College</p>
-              <p>Building a foundation in economics, agricultural systems, operations, statistics, and applied research methods.</p>
+          <div class="timeline-item timeline-item--now">
+            <div class="timeline-dot">NOW</div>
+            <div>
+              <div class="timeline-head"><h3><span class="lang-zh">继续做冷链研究，也开始整理这个网站</span><span class="lang-en">Continuing cold-chain research and building this site</span></h3><span class="timeline-date">2026 —</span></div>
+              <p class="timeline-type"><span class="lang-zh">研究 / 记录</span><span class="lang-en">Research / Documentation</span></p>
+              <p><span class="lang-zh">在整理项目、方法和材料的同时，尝试把自己的学习过程变成可持续更新的个人空间。</span><span class="lang-en">While organising projects, methods, and materials, I am turning my learning process into a personal space that can keep growing.</span></p>
             </div>
           </div>
-
-          <div class="timeline-item">
-            <div class="timeline-dot">CC</div>
-            <div class="timeline-card">
-              <div class="timeline-header">
-                <h3>Research Project Lead · Cold-Chain Demand Forecasting</h3>
-                <span class="timeline-date">Jan 2026 — Present</span>
-              </div>
-              <p class="timeline-org">Tonghai County, Yunnan</p>
-              <p>Designing a study of vegetable cold-chain demand using expert consultations, more than 200 survey responses, visits to 15 cold-storage facilities, a ten-year panel dataset, and forecasts for 2026–2028.</p>
-            </div>
-          </div>
-
           <div class="timeline-item">
             <div class="timeline-dot">VP</div>
-            <div class="timeline-card">
-              <div class="timeline-header">
-                <h3>Supply Chain Procurement Intern</h3>
-                <span class="timeline-date">Aug — Sep 2026</span>
-              </div>
-              <p class="timeline-org">VIPCAKE (Anhui) Food Co., Ltd.</p>
-              <p>Used ERP and Excel to support fruit purchasing, warehouse receiving, purchase-order records, invoice reconciliation, and cross-functional follow-up on inventory exceptions.</p>
+            <div>
+              <div class="timeline-head"><h3><span class="lang-zh">唯品客供应链采购实习</span><span class="lang-en">Supply-chain procurement internship at VIPCAKE</span></h3><span class="timeline-date">Aug — Sep 2026</span></div>
+              <p class="timeline-type"><span class="lang-zh">实践</span><span class="lang-en">Practice</span></p>
+              <p><span class="lang-zh">使用 ERP 和 Excel 处理采购、入库、对账和异常跟进，第一次把课堂里的供应链概念放进每天的工作流程。</span><span class="lang-en">Used ERP and Excel for purchasing, receiving, reconciliation, and exception follow-up, bringing supply-chain concepts into everyday work.</span></p>
             </div>
           </div>
-
           <div class="timeline-item">
-            <div class="timeline-dot">BC</div>
-            <div class="timeline-card">
-              <div class="timeline-header">
-                <h3>Lobby Service Intern · Bank of China</h3>
-                <span class="timeline-date">Feb 2026</span>
-              </div>
-              <p class="timeline-org">Maanshan Municipal Square Branch</p>
-              <p>Supported customer guidance and document checks, while assisting with process observation, operational records, and routine data organisation.</p>
+            <div class="timeline-dot">EC</div>
+            <div>
+              <div class="timeline-head"><h3><span class="lang-zh">泰国 Shopee 跨境出海模拟</span><span class="lang-en">Cross-border Shopee simulation for Thailand</span></h3><span class="timeline-date">Mar — May 2026</span></div>
+              <p class="timeline-type"><span class="lang-zh">项目</span><span class="lang-en">Project</span></p>
+              <p><span class="lang-zh">从市场、竞品、产品定位到直播与内容方案，完整设计一次云南农产品进入海外电商市场的模拟路径。</span><span class="lang-en">Designed a simulated route to market for a Yunnan agricultural product, from consumer research and positioning to live-streaming and content.</span></p>
             </div>
           </div>
-
           <div class="timeline-item">
-            <div class="timeline-dot">WJ</div>
-            <div class="timeline-card">
-              <div class="timeline-header">
-                <h3>Finance Department Intern</h3>
-                <span class="timeline-date">Jan 2026</span>
-              </div>
-              <p class="timeline-org">Anhui Wanjiang Holdings Group Co., Ltd.</p>
-              <p>Assisted with monthly accounting vouchers, invoice and payment-document filing, record matching, and the organisation of financial archives.</p>
+            <div class="timeline-dot">FI</div>
+            <div>
+              <div class="timeline-head"><h3><span class="lang-zh">财务与中国银行实习</span><span class="lang-en">Finance and Bank of China internships</span></h3><span class="timeline-date">Jan — Feb 2026</span></div>
+              <p class="timeline-type"><span class="lang-zh">实践</span><span class="lang-en">Practice</span></p>
+              <p><span class="lang-zh">接触凭证归档、单据复核、银行厅堂服务和现场巡检，学习严谨记录与跨团队沟通。</span><span class="lang-en">Worked with financial archives, document checks, bank service, and site inspections, learning careful records and cross-team communication.</span></p>
             </div>
           </div>
-
           <div class="timeline-item">
-            <div class="timeline-dot">RC</div>
-            <div class="timeline-card">
-              <div class="timeline-header">
-                <h3>Independent Researcher · Yunnan Coffee and RCEP</h3>
-                <span class="timeline-date">Sep 2025 — Jun 2026</span>
-              </div>
-              <p class="timeline-org">Regional trade and agricultural value chains</p>
-              <p>Examining how regional trade rules, market demand, and value-chain position shape cooperation opportunities for Yunnan's coffee industry.</p>
+            <div class="timeline-dot">FR</div>
+            <div>
+              <div class="timeline-head"><h3><span class="lang-zh">供应链田野调研与 RCEP 咖啡研究</span><span class="lang-en">Supply-chain fieldwork and RCEP coffee research</span></h3><span class="timeline-date">Sep 2025 — Jun 2026</span></div>
+              <p class="timeline-type"><span class="lang-zh">研究</span><span class="lang-en">Research</span></p>
+              <p><span class="lang-zh">走进花卉市场、餐厅门店与冷库，同时从区域贸易规则理解云南咖啡的价值链位置。</span><span class="lang-en">Visited flower markets, restaurants, and cold-storage facilities while studying Yunnan coffee’s position within regional trade rules.</span></p>
             </div>
           </div>
-
           <div class="timeline-item">
-            <div class="timeline-dot">CF</div>
-            <div class="timeline-card">
-              <div class="timeline-header">
-                <h3>Group Lead · Cut-Flower Value Chain Study</h3>
-                <span class="timeline-date">Nov — Dec 2025</span>
-              </div>
-              <p class="timeline-org">Agriculture, culture, and tourism</p>
-              <p>Coordinated a team mapping the actors and activities in Yunnan's cut-flower value chain and exploring links between agriculture, culture, and tourism.</p>
+            <div class="timeline-dot">CM</div>
+            <div>
+              <div class="timeline-head"><h3><span class="lang-zh">校园媒体、志愿与跨文化交流</span><span class="lang-en">Campus media, volunteering, and cross-cultural exchange</span></h3><span class="timeline-date">2023 — Present</span></div>
+              <p class="timeline-type"><span class="lang-zh">社区</span><span class="lang-en">Community</span></p>
+              <p><span class="lang-zh">参与校园传媒、国际交流与志愿项目，练习写作、编辑、现场沟通和多语言表达。</span><span class="lang-en">Took part in campus media, international exchange, and volunteering, practising writing, editing, on-site communication, and multilingual expression.</span></p>
             </div>
           </div>
-
           <div class="timeline-item">
-            <div class="timeline-dot">XR</div>
-            <div class="timeline-card">
-              <div class="timeline-header">
-                <h3>Group Lead · Restaurant Logistics Field Study</h3>
-                <span class="timeline-date">Nov — Dec 2025</span>
-              </div>
-              <p class="timeline-org">Yumanzi Xuanwei Restaurant</p>
-              <p>Used interviews and field observation to understand purchasing, storage, delivery, store coordination, and demand fluctuation in a restaurant supply chain.</p>
+            <div class="timeline-dot">YAU</div>
+            <div>
+              <div class="timeline-head"><h3><span class="lang-zh">进入云南农业大学国际学院</span><span class="lang-en">Entered Yunnan Agricultural University International College</span></h3><span class="timeline-date">Sep 2023</span></div>
+              <p class="timeline-type"><span class="lang-zh">教育</span><span class="lang-en">Education</span></p>
+              <p><span class="lang-zh">开始农林经济管理本科学习，也开启对农业、商业和社会问题的持续观察。</span><span class="lang-en">Began the BSc in Agricultural and Forestry Economics and a continuing interest in agriculture, business, and social questions.</span></p>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="content-section">
-        <div class="section-heading reveal">
-          <p class="section-kicker">Selected work</p>
-          <h2>Projects</h2>
-          <p class="section-intro">Each project starts with an operational question and records the process behind the result, including data sources, methods, constraints, and what I learned.</p>
+      <section class="section reveal">
+        <div class="section-head">
+          <p class="kicker"><span class="lang-zh">精选项目</span><span class="lang-en">Selected work</span></p>
+          <h2><span class="lang-zh">从问题、过程到材料</span><span class="lang-en">From question to process and material</span></h2>
+          <p class="section-intro"><span class="lang-zh">项目页面会逐步补充照片、报告 PDF、文章和外部链接，让同一段工作可以用不同证据呈现。</span><span class="lang-en">Project pages will gradually include photos, report PDFs, articles, and external links so each piece of work can be shown through different forms of evidence.</span></p>
         </div>
 
         <div class="project-grid">
           <article class="project-card reveal">
-            <a class="project-thumb project-thumb--chain" href="projects.html#cold-chain" aria-label="Read the cold-chain project">
+            <a class="project-cover project-cover--chain" href="projects.html#cold-chain">
               <span class="project-number">01</span>
-              <span class="project-visual">COLD<br>CHAIN</span>
-              <span class="project-thumb__meta">Tonghai · Forecasting</span>
+              <span class="project-title-mark">COLD<br>CHAIN</span>
+              <span class="project-meta"><span class="lang-zh">通海 · 需求预测</span><span class="lang-en">Tonghai · Forecasting</span></span>
             </a>
             <div class="project-body">
-              <div class="tag-row"><span>Cold-chain logistics</span><span>Demand forecasting</span></div>
-              <h3><a href="projects.html#cold-chain">Vegetable Cold-Chain Demand Forecasting in Tonghai County</a></h3>
-              <p>A field-based study combining surveys, cold-storage visits, panel data, and EViews forecasts for 2026–2028.</p>
-              <a class="card-link" href="projects.html#cold-chain">Read project <span aria-hidden="true">→</span></a>
+              <div class="tags"><span><span class="lang-zh">冷链物流</span><span class="lang-en">Cold chain</span></span><span><span class="lang-zh">面板数据</span><span class="lang-en">Panel data</span></span></div>
+              <h3><a href="projects.html#cold-chain"><span class="lang-zh">通海县蔬菜冷链需求预测与分析</span><span class="lang-en">Vegetable Cold-Chain Demand Forecasting in Tonghai</span></a></h3>
+              <p><span class="lang-zh">结合问卷、专家咨询、冷库调研与十年面板数据，理解蔬菜冷链需求并预测 2026–2028 年走势。</span><span class="lang-en">Combining surveys, expert consultation, cold-storage visits, and a ten-year panel dataset to understand and forecast cold-chain demand.</span></p>
+              <a class="card-link" href="projects.html#cold-chain"><span class="lang-zh">阅读项目</span><span class="lang-en">Read project</span> <span class="icon icon-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
-
           <article class="project-card reveal">
-            <a class="project-thumb project-thumb--coffee" href="projects.html#rcep" aria-label="Read the RCEP coffee project">
+            <a class="project-cover project-cover--coffee" href="projects.html#rcep">
               <span class="project-number">02</span>
-              <span class="project-visual">RCEP<br>COFFEE</span>
-              <span class="project-thumb__meta">Yunnan · Regional trade</span>
+              <span class="project-title-mark">RCEP<br>COFFEE</span>
+              <span class="project-meta"><span class="lang-zh">云南 · 区域经贸</span><span class="lang-en">Yunnan · Regional trade</span></span>
             </a>
             <div class="project-body">
-              <div class="tag-row"><span>RCEP</span><span>Value chains</span></div>
-              <h3><a href="projects.html#rcep">Yunnan's Coffee Industry and Trade Cooperation under RCEP</a></h3>
-              <p>An independent study of regional trade rules, industry conditions, and the cooperation space available to Yunnan coffee.</p>
-              <a class="card-link" href="projects.html#rcep">Read project <span aria-hidden="true">→</span></a>
+              <div class="tags"><span>RCEP</span><span><span class="lang-zh">价值链</span><span class="lang-en">Value chains</span></span></div>
+              <h3><a href="projects.html#rcep"><span class="lang-zh">RCEP 框架下云南咖啡产业经贸合作分析</span><span class="lang-en">Yunnan’s Coffee Industry under RCEP</span></a></h3>
+              <p><span class="lang-zh">从贸易规则、市场结构与产业条件出发，分析云南咖啡在区域市场中的合作空间与升级方向。</span><span class="lang-en">Analysing cooperation and upgrading opportunities for Yunnan coffee through trade rules, market structure, and industry conditions.</span></p>
+              <a class="card-link" href="projects.html#rcep"><span class="lang-zh">阅读项目</span><span class="lang-en">Read project</span> <span class="icon icon-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
-
           <article class="project-card reveal">
-            <a class="project-thumb project-thumb--lemon" href="projects.html#lemon" aria-label="Read the cross-border e-commerce project">
+            <a class="project-cover project-cover--lemon" href="projects.html#lemon">
               <span class="project-number">03</span>
-              <span class="project-visual">MARKET<br>ENTRY</span>
-              <span class="project-thumb__meta">Thailand · Shopee</span>
+              <span class="project-title-mark">MARKET<br>ENTRY</span>
+              <span class="project-meta"><span class="lang-zh">泰国 · Shopee</span><span class="lang-en">Thailand · Shopee</span></span>
             </a>
             <div class="project-body">
-              <div class="tag-row"><span>Cross-border e-commerce</span><span>Market entry</span></div>
-              <h3><a href="projects.html#lemon">Simulated Launch of Yunnan Freeze-Dried Lemon on Thailand's Shopee</a></h3>
-              <p>A market-entry simulation covering product positioning, platform research, operations, and the route from Yunnan to Thai consumers.</p>
-              <a class="card-link" href="projects.html#lemon">Read project <span aria-hidden="true">→</span></a>
+              <div class="tags"><span><span class="lang-zh">跨境电商</span><span class="lang-en">E-commerce</span></span><span><span class="lang-zh">市场进入</span><span class="lang-en">Market entry</span></span></div>
+              <h3><a href="projects.html#lemon"><span class="lang-zh">云南冻干柠檬片泰国 Shopee 出海模拟</span><span class="lang-en">Yunnan Freeze-Dried Lemon on Thailand’s Shopee</span></a></h3>
+              <p><span class="lang-zh">围绕消费者、竞品、定位、内容与直播方案，模拟云南农产品进入泰国电商市场。</span><span class="lang-en">A simulated market entry covering consumers, competitors, positioning, content, and live-streaming for a Yunnan product.</span></p>
+              <a class="card-link" href="projects.html#lemon"><span class="lang-zh">阅读项目</span><span class="lang-en">Read project</span> <span class="icon icon-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
-
           <article class="project-card reveal">
-            <a class="project-thumb project-thumb--flower" href="projects.html#flower" aria-label="Read the cut-flower value-chain project">
+            <a class="project-cover project-cover--flower" href="projects.html#flower">
               <span class="project-number">04</span>
-              <span class="project-visual">FLOWER<br>VALUE</span>
-              <span class="project-thumb__meta">Yunnan · Value chains</span>
+              <span class="project-title-mark">FLOWER<br>VALUE</span>
+              <span class="project-meta"><span class="lang-zh">云南 · 农文旅</span><span class="lang-en">Yunnan · Agri-tourism</span></span>
             </a>
             <div class="project-body">
-              <div class="tag-row"><span>Cut flowers</span><span>Agri-tourism</span></div>
-              <h3><a href="projects.html#flower">Yunnan's Cut-Flower Value Chain and Agri-Culture-Tourism Integration</a></h3>
-              <p>Mapping growers, markets, logistics, and consumers, then exploring where agriculture, culture, and tourism can connect.</p>
-              <a class="card-link" href="projects.html#flower">Read project <span aria-hidden="true">→</span></a>
+              <div class="tags"><span><span class="lang-zh">鲜切花</span><span class="lang-en">Cut flowers</span></span><span><span class="lang-zh">产业链</span><span class="lang-en">Value chains</span></span></div>
+              <h3><a href="projects.html#flower"><span class="lang-zh">云南鲜切花产业链与农文旅融合调研</span><span class="lang-en">Yunnan’s Cut-Flower Value Chain and Agri-Tourism</span></a></h3>
+              <p><span class="lang-zh">走访花卉基地与市场，梳理产业链参与者，并思考农业、文化与旅游怎样产生真正的连接。</span><span class="lang-en">Visiting flower bases and markets to map value-chain actors and examine meaningful links across agriculture, culture, and tourism.</span></p>
+              <a class="card-link" href="projects.html#flower"><span class="lang-zh">阅读项目</span><span class="lang-en">Read project</span> <span class="icon icon-arrow" aria-hidden="true"></span></a>
             </div>
           </article>
         </div>
-
-        <div class="section-cta reveal">
-          <p>Five projects are documented in detail.</p>
-          <a class="button button--outline" href="projects.html">View all projects <span aria-hidden="true">→</span></a>
+        <div class="feature-strip">
+          <p><span class="lang-zh">五个项目已经整理成完整案例。</span><span class="lang-en">Five projects are documented as full case notes.</span></p>
+          <a class="button button--outline" href="projects.html"><span class="lang-zh">查看全部项目</span><span class="lang-en">View all projects</span> <span class="icon icon-arrow" aria-hidden="true"></span></a>
         </div>
       </section>
 
-      <section class="content-section reveal">
-        <div class="section-heading">
-          <p class="section-kicker">Questions I keep returning to</p>
-          <h2>Research Interests</h2>
+      <section class="section reveal">
+        <div class="section-head">
+          <p class="kicker"><span class="lang-zh">最近整理</span><span class="lang-en">In the notebook</span></p>
+          <h2><span class="lang-zh">项目之外的笔记</span><span class="lang-en">Notes beyond projects</span></h2>
         </div>
-        <div class="interest-layout">
-          <ul class="interest-list">
-            <li>Operations and supply-chain management</li>
-            <li>Agricultural and food value chains</li>
-            <li>Cold-chain logistics and demand forecasting</li>
-            <li>Cross-border e-commerce and regional trade</li>
-            <li>Field research and applied econometrics</li>
-          </ul>
-          <aside class="research-note">
-            <p class="research-note__label">Working principle</p>
-            <blockquote>“Understand how the system actually works before choosing the model.”</blockquote>
-            <p>I care about reliable data, clearly framed questions, and conclusions that can return to the real operational context.</p>
-          </aside>
+        <div class="mini-post-grid">
+          <article class="mini-post"><span class="index">01</span><h3><span class="lang-zh">工具与工作流</span><span class="lang-en">Tools and workflow</span></h3><p><span class="lang-zh">记录 EViews、Excel、Python、写作与资料整理中真正省时间的方法。</span><span class="lang-en">Notes on EViews, Excel, Python, writing, and research workflows that genuinely save time.</span></p><span><span class="lang-zh">持续整理</span><span class="lang-en">Ongoing</span></span></article>
+          <article class="mini-post"><span class="index">02</span><h3><span class="lang-zh">阅读与思考</span><span class="lang-en">Reading and ideas</span></h3><p><span class="lang-zh">保存阅读后仍然留下来的问题，而不只是书的摘要。</span><span class="lang-en">Keeping the questions that remain after reading, not only summaries of books.</span></p><span><span class="lang-zh">持续整理</span><span class="lang-en">Ongoing</span></span></article>
+          <article class="mini-post"><span class="index">03</span><h3><span class="lang-zh">研究方法</span><span class="lang-en">Research methods</span></h3><p><span class="lang-zh">写下调研设计、数据清理、访谈和分析过程中被最终报告省略的步骤。</span><span class="lang-en">Documenting the survey design, data cleaning, interviews, and analysis steps usually removed from final reports.</span></p><span><span class="lang-zh">持续整理</span><span class="lang-en">Ongoing</span></span></article>
+        </div>
+        <div class="feature-strip">
+          <p><span class="lang-zh">笔记会按主题逐步加入，不堆砌虚构内容。</span><span class="lang-en">Notes will be added by theme over time, without invented content.</span></p>
+          <a class="button button--outline" href="notes.html"><span class="lang-zh">进入 Notes</span><span class="lang-en">Visit Notes</span> <span class="icon icon-arrow" aria-hidden="true"></span></a>
         </div>
       </section>
 
-      <section class="content-section reveal">
-        <div class="section-heading">
-          <p class="section-kicker">Recent milestones</p>
-          <h2>News &amp; Updates</h2>
-        </div>
-        <div class="news-grid">
-          <article class="news-card news-card--feature">
-            <div class="news-meta"><span>Dec 2026</span><span>Website</span></div>
-            <p>Launched this personal academic website to document projects, learning, and research interests.</p>
+      <section class="section reveal">
+        <div class="beyond-grid">
+          <article class="beyond-feature">
+            <p class="kicker"><span class="lang-zh">研究与生活之间</span><span class="lang-en">Beyond the main question</span></p>
+            <h2><span class="lang-zh">摄影、阅读与日常观察</span><span class="lang-en">Photography, reading, and ordinary observations</span></h2>
+            <p><span class="lang-zh">我喜欢记录那些不会马上变成结论的东西。它们帮助我保留好奇心，也提醒我，一个人并不只由项目和经历组成。</span><span class="lang-en">I like recording things that do not immediately become conclusions. They keep my curiosity alive and remind me that a person is more than projects and experience.</span></p>
           </article>
-          <article class="news-card">
-            <div class="news-meta"><span>2026</span><span>Project</span></div>
-            <p>Completed the simulated cross-border launch of Yunnan freeze-dried lemon on Thailand's Shopee.</p>
-          </article>
-          <article class="news-card">
-            <div class="news-meta"><span>2025</span><span>Research</span></div>
-            <p>Began an independent RCEP coffee study and two field-based supply-chain projects in Yunnan.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="content-section content-section--beyond reveal">
-        <div class="beyond-copy">
-          <p class="section-kicker">Life outside the main question</p>
-          <h2>Beyond Research</h2>
-          <p>Notes, teaching ideas, photographs, and observations from everyday life are part of how I think. This section is a place for the quieter material that supports and surrounds the research.</p>
-          <a class="button button--outline" href="beyond.html">Visit Beyond Research <span aria-hidden="true">→</span></a>
-        </div>
-        <div class="beyond-words" aria-hidden="true">
-          <span>observe</span>
-          <span>record</span>
-          <span>connect</span>
+          <div class="beyond-stack">
+            <article class="beyond-small"><h3><span class="lang-zh">照片</span><span class="lang-en">Photography</span></h3><p><span class="lang-zh">市场、街道、田野、花和每次抬头时看见的天空。</span><span class="lang-en">Markets, streets, fields, flowers, and the sky I notice along the way.</span></p></article>
+            <article class="beyond-small"><h3><span class="lang-zh">阅读</span><span class="lang-en">Reading</span></h3><p><span class="lang-zh">书、文章、播客和那些值得重新想一遍的句子。</span><span class="lang-en">Books, articles, podcasts, and sentences worth thinking through again.</span></p></article>
+            <a class="button button--outline" href="beyond.html"><span class="lang-zh">进入生活与兴趣</span><span class="lang-en">Explore Beyond</span> <span class="icon icon-arrow" aria-hidden="true"></span></a>
+          </div>
         </div>
       </section>
     </article>
   </main>
 
   <footer class="site-footer">
-    <div>
-      <strong>Zheyan Zhao <span lang="zh-CN">赵喆彦</span></strong>
-      <p>Agricultural economics, operations, and supply chains.</p>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <strong>Zheyan Zhao · 赵喆彦</strong>
+        <p><span class="lang-zh">在农业、供应链、学习与生活之间持续记录。</span><span class="lang-en">A continuing record across agriculture, supply chains, learning, and everyday life.</span></p>
+      </div>
+      <div class="footer-col">
+        <h3><span class="lang-zh">浏览</span><span class="lang-en">Explore</span></h3>
+        <a href="index.html"><span class="lang-zh">关于我</span><span class="lang-en">About</span></a>
+        <a href="projects.html"><span class="lang-zh">项目</span><span class="lang-en">Projects</span></a>
+        <a href="notes.html"><span class="lang-zh">笔记</span><span class="lang-en">Notes</span></a>
+        <a href="courses.html"><span class="lang-zh">课程</span><span class="lang-en">Courses</span></a>
+        <a href="beyond.html"><span class="lang-zh">生活与兴趣</span><span class="lang-en">Beyond</span></a>
+      </div>
+      <div class="footer-col">
+        <h3><span class="lang-zh">联系</span><span class="lang-en">Contact</span></h3>
+        <a href="mailto:zhaozy0618@outlook.com">zhaozy0618@outlook.com</a>
+        <a href="mailto:2023315622@stu.ynau.edu.cn">2023315622@stu.ynau.edu.cn</a>
+        <a href="tel:+8617355516919">+86 173 5551 6919</a>
+        <button type="button" data-contact="wechat">WeChat · zhaozy0618</button>
+        <a href="https://github.com/zhaozy0618Bob" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.xiaohongshu.com/user/profile/6200ebac000000001000cfbd" target="_blank" rel="noopener noreferrer"><span class="lang-zh">小红书</span><span class="lang-en">Xiaohongshu</span></a>
+        <a href="https://space.bilibili.com/397835449" target="_blank" rel="noopener noreferrer">Bilibili</a>
+      </div>
     </div>
-    <div class="footer-links">
-      <a href="https://github.com/zhaozy0618Bob" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="projects.html">Projects</a>
-      <a href="beyond.html">Beyond</a>
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> Zheyan Zhao</span>
+      <span><span class="lang-zh">保留过程，也保留好奇心。</span><span class="lang-en">Keeping the process, and the curiosity.</span></span>
     </div>
-    <p class="copyright">© <span data-year>2026</span> Zheyan Zhao</p>
   </footer>
 
   <script src="assets/js/site.js"></script>
