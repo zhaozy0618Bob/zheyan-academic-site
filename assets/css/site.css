@@ -1702,3 +1702,13 @@ html[data-theme="dark"] .button--solid {
     transform: none;
   }
 }
+
+/* Cartoon portrait for the top-left brand mark. */
+.brand-mark {
+  overflow: hidden;
+  border-radius: 50%;
+  background: url("../brand-cartoon.webp") center / cover no-repeat;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+}
