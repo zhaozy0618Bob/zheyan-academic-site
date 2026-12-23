@@ -1068,6 +1068,7 @@ html[data-theme="dark"] .button--solid {
 .project-entry {
   padding: 42px 0 48px;
   border-top: 1px solid var(--line);
+  scroll-margin-top: 130px;
 }
 
 .project-entry__head {
@@ -1711,4 +1712,116 @@ html[data-theme="dark"] .button--solid {
   color: transparent;
   font-size: 0;
   line-height: 0;
+}
+
+/* Evidence media: figures, video, attachments, photo gallery */
+.media-figure {
+  margin: 0;
+}
+
+.media-figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  background: var(--surface-soft);
+}
+
+.media-figure figcaption,
+.project-video figcaption {
+  margin-top: 6px;
+  color: var(--faint);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.project-gallery {
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+}
+
+.project-evidence {
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+
+.project-evidence h3 {
+  margin: 0 0 12px;
+  color: var(--green-mid);
+  font-family: var(--sans);
+  font-size: 0.67rem;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.project-video {
+  margin: 20px 0 0;
+  max-width: 720px;
+}
+
+.project-video video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #111;
+  border: 1px solid var(--line);
+}
+
+.attachment-list a {
+  color: var(--green-mid);
+  transition: border-color 0.2s ease;
+}
+
+.attachment-list a:hover {
+  border-color: var(--clay);
+}
+
+.attachment-list strong {
+  letter-spacing: 0.06em;
+}
+
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.resource-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.resource-list a {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 220px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.2s ease;
+}
+
+.resource-list a:hover {
+  border-color: var(--clay);
+}
+
+.resource-list strong {
+  font-size: 0.85rem;
+}
+
+.resource-list small {
+  color: var(--faint);
+  font-size: 0.66rem;
+}
+
+.icon-instagram {
+  -webkit-mask-image: url("../icons/instagram.svg");
+  mask-image: url("../icons/instagram.svg");
 }
