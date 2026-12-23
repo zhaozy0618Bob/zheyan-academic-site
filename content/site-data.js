@@ -96,7 +96,7 @@
             {
               index: "01",
               h3: bi("真实问题与田野", "Real questions and fieldwork"),
-              p: bi("先理解业务如何运转，再决定用什么数据和方法。咖啡、花卉、跨境电商和餐饮项目都从这里开始。", "Understand how the work happens before choosing data and methods. My coffee, flower, e-commerce, and restaurant projects all begin here.")
+              p: bi("先理解业务如何运转，再决定用什么数据和方法。咖啡、花卉、跨境电商、餐饮与零售供应链项目都从这里开始。", "Understand how the work happens before choosing data and methods. My coffee, flower, e-commerce, restaurant, and retail supply-chain projects all begin here.")
             },
             {
               index: "02",
@@ -245,11 +245,11 @@
       projects: {
         titleZh: "项目 | 赵喆彦",
         titleEn: "Projects | Zheyan Zhao",
-        description: "赵喆彦的项目记录：农业供应链、RCEP、跨境电商与农文旅，附报告、图表与宣传片。",
+        description: "赵喆彦的项目记录：RCEP 咖啡、跨境电商、鲜切花、餐饮与零售供应链，附报告、图表与宣传片。",
         h1: bi("项目", "Projects"),
         lead: bi(
-          "我把项目当作理解真实系统的过程。这里记录问题、角色、方法、限制和阶段性结果。照片、报告 PDF、文章和外部链接会随着材料整理逐步加入。",
-          "I treat projects as a way to understand real systems. These notes record the question, my role, methods, constraints, and current outcome. Photos, report PDFs, articles, and external links will be added as the material is organised."
+          "我把项目当作理解真实系统的过程。这里记录问题、角色、方法、限制和阶段性结果。已整理的报告 PDF、图表和宣传片可直接从对应项目下方打开，其余材料会继续补齐。",
+          "I treat projects as a way to understand real systems. These notes record the question, my role, methods, constraints, and current outcome. Organised report PDFs, figures, and videos can be opened under each project; more material will be added over time."
         ),
         entries: [
           {
@@ -350,22 +350,52 @@
             id: "restaurant", number: "04",
             kicker: bi("餐饮供应链", "Food-service supply chains"),
             title: bi("余蛮子宣威餐厅物流与供应链调研", "Logistics and Supply Chain at Yumanzi Xuanwei Restaurant"),
-            tags: [bi("小组负责人", "Group lead"), bi("门店调研", "Store research"), bi("供应链韧性", "Resilience")],
+            tags: [bi("小组负责人", "Group lead"), bi("门店调研", "Store research"), bi("需求预测", "Demand forecasting")],
             blocks: [
               {
                 h3: bi("研究问题", "Research question"),
-                p: bi("一家餐厅怎样组织采购、储存、配送、门店协作与需求波动？在不确定环境中，哪些做法能让供应链更有韧性？", "How does a restaurant organise purchasing, storage, delivery, store coordination, and demand fluctuation? What makes its supply chain more resilient?")
+                p: bi("一家地方连锁餐厅怎样组织上游采购、中央厨房加工与冷链、门店前厅后厨与外卖？疫情冲击之后，哪些做法能让供应链更有韧性？", "How does a local restaurant chain organise upstream sourcing, central-kitchen processing and cold chain, and front- and back-of-house operations? Which practices make its supply chain more resilient after a pandemic shock?")
               },
               {
                 h3: bi("项目过程", "Process"),
-                p: bi("走访线下门店、访谈负责人，收集运营与菜品销售信息，梳理库存调控、数字化备货、菜单优化等柔性策略，并完成英文报告相关章节。", "Visited stores and interviewed managers, collected operational and sales information, examined inventory control and menu flexibility, and wrote part of the English report.")
+                p: bi("以余蛮子宣威小炒肉小康大道店为对象（48 张桌、399 个座位、日均 500–600 位顾客、日营收约 2.8–3.5 万元），走访门店并访谈店长，把供应链拆成上游年度供应合同、中游中央厨房与冷链运输、下游门店与外卖三层；再用 52 周模拟营收数据比较加权移动平均与指数平滑两种需求预测方法，讨论库存调控、数字化备货与菜单调整。", "Studied the Yumanzi Xuanwei Stir-fried Pork restaurant on Xiaokang Dadao (48 tables, 399 seats, 500–600 daily customers, roughly RMB 28,000–35,000 daily revenue). Visited the store and interviewed the manager, mapped the supply chain into upstream annual supply contracts, midstream central-kitchen processing and cold-chain transport, and downstream store and delivery operations, then compared weighted moving average with exponential smoothing on simulated 52-week revenue data.")
               }
             ],
             aside: {
               h3: bi("我的职责", "My role"),
-              p: bi("调研协调、访谈与观察、资料整合、分析路径和英文报告写作。", "Research coordination, interviews and observation, synthesis, analysis, and English report writing."),
-              status: bi("2025.11 — 2025.12 · 完成", "Nov — Dec 2025 · Completed")
-            }
+              p: bi("调研协调、访谈提纲与实地观察、资料整合、需求预测分析和英文报告写作。", "Research coordination, interview design and observation, synthesis, demand-forecasting analysis, and English report writing."),
+              status: bi("2025.10 — 2025.12 · COMM 293 · 完成", "Oct — Dec 2025 · COMM 293 · Completed")
+            },
+            evidenceHeading: bi("调研报告", "Survey report"),
+            attachments: [
+              { href: "assets/media/restaurant/report-yumanzi-supply-chain.pdf", label: bi("余蛮子宣威餐厅物流与供应链调研报告（英文，13 页）", "Survey and Analysis on the Logistics and Supply Chain of Yumanzi Xuanwei Restaurant (EN, 13 pp.)"), kind: "PDF" }
+            ]
+          },
+          {
+            id: "walmart", number: "05",
+            kicker: bi("零售供应链", "Retail supply chains"),
+            title: bi("沃尔玛中国（昆明）生鲜供应链战略评估", "Walmart China (Kunming) Fresh-Food Supply Chain"),
+            tags: ["COMM 292", bi("波特五力", "Porter's five forces"), bi("延迟策略", "Postponement")],
+            blocks: [
+              {
+                h3: bi("研究问题", "Research question"),
+                p: bi("在昆明这样已趋饱和、价格敏感的生鲜零售市场里，外资连锁超市依靠规模与集中采购建立的供应链策略是否仍然适用？除成本效率之外，还能靠什么维持响应能力？", "In a saturated, price-sensitive fresh-food retail market like Kunming, does a foreign hypermarket chain's scale- and central-procurement-based supply chain strategy still hold? Beyond cost efficiency, what can sustain responsiveness?")
+              },
+              {
+                h3: bi("分析路径", "Approach"),
+                p: bi("以沃尔玛昆明大卖场与山姆会员店为对象，判定生鲜产品组合处于产品生命周期成熟期；用波特五力评估竞争环境（现有竞争 8/10、买方议价 8/10，沃尔玛份额 18%、永辉 15%）；对照 Pagh 与 Cooper 的投机／延迟模型，指出当前偏物流投机、集中采购，建议转向含区域加工能力的制造延迟；并绘制供应链地图，提出区域生鲜加工中心、增强溯源、动态库存分配与本地农业合作社联盟四项建议。", "Examined Walmart Kunming hypermarkets and Sam's Club, placed the fresh-food portfolio in the maturity stage of the product life cycle, and applied Porter's five forces (rivalry 8/10, buyer power 8/10; Walmart 18% share vs Yonghui 15%). Using Pagh and Cooper's speculation/postponement model, the report identifies a logistics-speculation strategy and recommends manufacturing postponement with regional processing, supported by a supply chain map and four recommendations: a regional fresh-food processing hub, enhanced traceability, dynamic inventory allocation, and alliances with local agricultural cooperatives.")
+              }
+            ],
+            aside: {
+              h3: bi("我的职责", "My role"),
+              p: bi("小组商业报告：行业与竞争分析、供应链策略评估、供应链地图与英文报告写作。", "Group business report: industry and competitive analysis, supply-chain strategy assessment, supply chain map, and English report writing."),
+              status: bi("2025.10 — 2025.12 · COMM 292 · 完成", "Oct — Dec 2025 · COMM 292 · Completed")
+            },
+            evidenceHeading: bi("商业报告与供应链地图", "Business report and supply chain map"),
+            attachments: [
+              { href: "assets/media/walmart/report-walmart-kunming-fresh-food.pdf", label: bi("沃尔玛中国（昆明）生鲜供应链商业报告（28 页）", "Business report on Walmart China (Kunming) fresh-food supply chain (28 pp.)"), kind: "PDF" },
+              { href: "assets/media/walmart/supply-chain-map-zh.pdf", label: bi("沃尔玛中文供应链地图", "Walmart supply chain map (Chinese)"), kind: "PDF" }
+            ]
           }
         ],
         emptyNote: bi(
